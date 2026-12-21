@@ -2,6 +2,52 @@
 
 <!-- version list -->
 
+## v1.0.5 (2026-12-21)
+
+### Bug Fixes
+
+- **ci**: Build both container architectures on pull requests
+  ([#66](https://github.com/jonfairbanks/mcp-gateway/pull/66),
+  [`7c89612`](https://github.com/jonfairbanks/mcp-gateway/commit/7c89612d337dbe97a6f6d724cbf2383034b98edd))
+
+### Chores
+
+- **deps**: Bump @upstash/context7-mcp in /upstreams
+  ([#64](https://github.com/jonfairbanks/mcp-gateway/pull/64),
+  [`2f0c256`](https://github.com/jonfairbanks/mcp-gateway/commit/2f0c256976cfc1c62882f4a98f894da98a8d5593))
+
+- **deps**: Bump @upstash/context7-mcp in /upstreams
+  ([#63](https://github.com/jonfairbanks/mcp-gateway/pull/63),
+  [`67b45d1`](https://github.com/jonfairbanks/mcp-gateway/commit/67b45d1d44b9f7979639c1056cd05f6f1e98384a))
+
+- **deps**: Bump @upstash/context7-mcp in /upstreams
+  ([#59](https://github.com/jonfairbanks/mcp-gateway/pull/59),
+  [`611b9b0`](https://github.com/jonfairbanks/mcp-gateway/commit/611b9b0fcab37d342ba73d1bcc891bbb4b60add1))
+
+- **deps**: Bump @upstash/context7-mcp in /upstreams
+  ([#48](https://github.com/jonfairbanks/mcp-gateway/pull/48),
+  [`81fc3c5`](https://github.com/jonfairbanks/mcp-gateway/commit/81fc3c5646a68f3b273868a4cc6fe2f86c628068))
+
+- **deps**: Bump actions/setup-python from 7.0.0 to 7.1.0
+  ([#52](https://github.com/jonfairbanks/mcp-gateway/pull/52),
+  [`d10d8b3`](https://github.com/jonfairbanks/mcp-gateway/commit/d10d8b3cb67cd864618e1bf98493775d28706ad7))
+
+- **deps**: Bump docker/login-action from 4.6.0 to 4.8.0
+  ([#55](https://github.com/jonfairbanks/mcp-gateway/pull/55),
+  [`12bd95a`](https://github.com/jonfairbanks/mcp-gateway/commit/12bd95acac5e0823888ab28a9d3a9b5b9ed75672))
+
+### Continuous Integration
+
+- Enable Dependabot auto-merge into develop
+  ([#60](https://github.com/jonfairbanks/mcp-gateway/pull/60),
+  [`2634a66`](https://github.com/jonfairbanks/mcp-gateway/commit/2634a66f0d4b6c9c66e51c7bbb1ba25faa4f3892))
+
+### Refactoring
+
+- Remove unused gateway code and simplify SSE parsing
+  ([`e58d15f`](https://github.com/jonfairbanks/mcp-gateway/commit/e58d15f3215ab1e481a6501ae9b29659390f898f))
+
+
 ## v1.0.4 (2026-10-13)
 
 ### Bug Fixes
