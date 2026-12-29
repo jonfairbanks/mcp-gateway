@@ -29,7 +29,24 @@ jobs:
         if: >
           steps.metadata.outputs.update-type == 'version-update:semver-patch' ||
           steps.metadata.outputs.update-type == 'version-update:semver-minor'
-        run: gh pr merge --auto --squash "$PR_URL"
+        run: |
+          # Review Python image updates manually, including grouped Docker updates.
+          if ! jq --exit-status --slurp '
+            length == 1 and (.[0] |
+              type == "array" and length > 0 and all(.[];
+                (.packageEcosystem | type == "string" and length > 0)
+                and (.dependencyName | type == "string" and length > 0)
+                and (.packageEcosystem != "docker" or
+                  (.dependencyName | test("(^|/)python$"; "i") | not))
+              )
+            )
+          ' <<< "$UPDATED_DEPENDENCIES" > /dev/null; then
+            echo "Auto-merge skipped for a Python image update or incomplete dependency metadata."
+            exit 0
+          fi
+
+          gh pr merge --auto --squash "$PR_URL"
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PR_URL: ${{ github.event.pull_request.html_url }}
+          UPDATED_DEPENDENCIES: ${{ steps.metadata.outputs.updated-dependencies-json }}
