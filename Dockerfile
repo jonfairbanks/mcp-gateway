@@ -4,7 +4,7 @@ WORKDIR /opt/mcp-upstreams
 COPY upstreams/package.json upstreams/package-lock.json ./
 RUN --mount=type=cache,target=/root/.npm npm ci --omit=dev --ignore-scripts --no-audit --no-fund
 
-FROM python:3.15-slim-bookworm
+FROM python:3.11-slim-bookworm
 
 COPY --from=upstreams /usr/local/bin/node /usr/local/bin/node
 COPY --from=upstreams /usr/local/lib/node_modules/npm /usr/local/lib/node_modules/npm
