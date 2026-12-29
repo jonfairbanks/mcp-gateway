@@ -2,6 +2,61 @@
 
 <!-- version list -->
 
+## v1.0.6 (2026-12-28)
+
+### Bug Fixes
+
+- Restore Python 3.11 and require review for runtime updates
+  ([#83](https://github.com/jonfairbanks/mcp-gateway/pull/83),
+  [`ee49e39`](https://github.com/jonfairbanks/mcp-gateway/commit/ee49e3909a2b534a4beba994db7af147bae76ff2))
+
+### Chores
+
+- **deps**: Add Python and Docker Dependabot coverage
+  ([#69](https://github.com/jonfairbanks/mcp-gateway/pull/69),
+  [`e4bad64`](https://github.com/jonfairbanks/mcp-gateway/commit/e4bad64aa2ef80a526e14c067b426eb2736cb484))
+
+- **deps**: Bump @upstash/context7-mcp in /upstreams
+  ([#73](https://github.com/jonfairbanks/mcp-gateway/pull/73),
+  [`d7d3308`](https://github.com/jonfairbanks/mcp-gateway/commit/d7d3308eca9b085a345f8af2eb8e900b37df2a91))
+
+- **deps**: Bump @upstash/context7-mcp in /upstreams
+  ([#68](https://github.com/jonfairbanks/mcp-gateway/pull/68),
+  [`a7adbcd`](https://github.com/jonfairbanks/mcp-gateway/commit/a7adbcd62159a89b028c1ea16798a7730bde07bd))
+
+- **deps**: Bump python from 3.11-slim-bookworm to 3.15-slim-bookworm
+  ([#71](https://github.com/jonfairbanks/mcp-gateway/pull/71),
+  [`e44fa06`](https://github.com/jonfairbanks/mcp-gateway/commit/e44fa06258258bda8df5719eb2df2fb4a26b800f))
+
+- **deps**: Update aiohttp requirement from >=3.9 to >=3.14.5
+  ([#77](https://github.com/jonfairbanks/mcp-gateway/pull/77),
+  [`08b6728`](https://github.com/jonfairbanks/mcp-gateway/commit/08b6728bae61fed9ad94b64c102cae2fdf969622))
+
+- **deps**: Update opentelemetry-api requirement
+  ([#81](https://github.com/jonfairbanks/mcp-gateway/pull/81),
+  [`99a486d`](https://github.com/jonfairbanks/mcp-gateway/commit/99a486ddd52114fb5ed4c1e7b0fd929a0d998463))
+
+- **deps**: Update opentelemetry-exporter-otlp requirement
+  ([#78](https://github.com/jonfairbanks/mcp-gateway/pull/78),
+  [`196301a`](https://github.com/jonfairbanks/mcp-gateway/commit/196301ab090b34d86c178585ac1ae092ea76d3c8))
+
+- **deps**: Update orjson requirement from >=3.10 to >=3.13.0
+  ([#82](https://github.com/jonfairbanks/mcp-gateway/pull/82),
+  [`62d38d9`](https://github.com/jonfairbanks/mcp-gateway/commit/62d38d9c9b5f9620e4a71fdefdc39787ac671ca9))
+
+- **deps**: Update prometheus-client requirement
+  ([#75](https://github.com/jonfairbanks/mcp-gateway/pull/75),
+  [`5c3e6e3`](https://github.com/jonfairbanks/mcp-gateway/commit/5c3e6e37af7ed259846fe85c4a4bdb9f6c666af5))
+
+- **deps**: Update pyyaml requirement from >=6.0 to >=6.0.5
+  ([#79](https://github.com/jonfairbanks/mcp-gateway/pull/79),
+  [`7ac7c7b`](https://github.com/jonfairbanks/mcp-gateway/commit/7ac7c7bfeac70e1dac5b2975e5d6e2759ff80849))
+
+- **deps-dev**: Update ruff requirement from >=0.15.6 to >=0.17.8
+  ([#74](https://github.com/jonfairbanks/mcp-gateway/pull/74),
+  [`87d6596`](https://github.com/jonfairbanks/mcp-gateway/commit/87d659625de6dca64bbb53db923b387e7afdbbf5))
+
+
 ## v1.0.5 (2026-12-21)
 
 ### Bug Fixes
