@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.7
-FROM node:24.21.0-bookworm-slim AS upstreams
+FROM node:26.15.1-bookworm-slim AS upstreams
 WORKDIR /opt/mcp-upstreams
 COPY upstreams/package.json upstreams/package-lock.json ./
 RUN --mount=type=cache,target=/root/.npm npm ci --omit=dev --ignore-scripts --no-audit --no-fund
